@@ -1,0 +1,23 @@
+.footer{
+    background-color: var(--roxo-principal);
+    text-align: center;
+}
+
+.footer p{
+    color: var(--roxo-escuro);
+    padding: 20px 0;
+}
+
+.redes_socais_footer h3{
+    color:var(--roxo-escuro);
+    font-size: 20px;
+    padding: 0 0 10px 0;
+}
+.icones_redes_socais_footer a{
+    color: var(--roxo-escuro);
+    font-size: 30px;
+}
+.icones_redes_socais_footer a:hover{
+    transform: translateY(-5px) scale(1.03);
+    color: var(--cor-branco);
+}

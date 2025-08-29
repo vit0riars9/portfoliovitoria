@@ -1,0 +1,100 @@
+.contato{
+    padding:70px 0;
+}
+.content_titulos_secoes {
+    margin: 100px 0;
+    text-align: center;
+
+}
+
+.titulo_secoes {
+    font-size: 37px;
+    color: var(--cor-preta);
+    font-weight: 700;
+}
+
+.subtitulo_secoes {
+    color: var(--cor-cinza);
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.content_contato {
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    align-items: flex-start;
+    margin-top: 40px;
+    flex-wrap: wrap; 
+}
+
+.dados_contato {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 16px;
+    color: var(--cor-cinza);
+    padding: 70px 0;
+
+}
+
+.dados_contato p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 20px;
+}
+
+.faleComigo {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.faleComigo label {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--cor-preta);
+}
+
+.faleComigo input,
+.faleComigo textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid var(--roxo-principal); /* borda roxa */
+    border-radius: 10px;
+    background: #fff; /* fundo branco */
+    font-size: 15px;
+    outline: none;
+    transition: all 0.3s ease;
+    color: var(--cor-preta);
+}
+
+.faleComigo input:focus,
+.faleComigo textarea:focus {
+    box-shadow: 0 0 8px var(--roxo-claro); 
+}
+
+.faleComigo textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.botao_contato {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--roxo-principal);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.botao_contato:hover {
+    background-color: var(--roxo-medio);
+}
+

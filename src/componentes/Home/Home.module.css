@@ -1,0 +1,48 @@
+.home{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    font-family: var(--fonte-principal);
+    gap: 40px;
+    padding: 40px 0;
+}
+
+.content_texto_home{
+    padding-top: 100px;
+}
+
+.titulo_home{
+    font-size: 50px;
+    margin: 0;
+    color: var(--cor-preta);
+}
+
+.descricao_home{
+    color: var(--cor-cinza);
+}
+.subtitulo_home{
+    color: var(--cor-cinza);
+}
+
+.minhaFoto{
+    width: 400px;
+    height: 400px;
+}
+
+.redes_sociais_home {
+    display: flex;
+    gap: 1rem;
+    margin-top: 40px;
+  }
+  
+  .redes_sociais_home a {
+    font-size: 1.8rem;
+    color: var(--roxo-principal);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .redes_sociais_home a:hover {
+    transform: scale(1.2);
+    color: var(--roxo-medio);
+    transform: translateY(-5px) scale(1.03);
+  }

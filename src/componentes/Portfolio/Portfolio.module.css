@@ -1,0 +1,85 @@
+.content_titulos_secoes{
+    margin-top: 100px;
+    display: block;
+    text-align: center;
+    display: block;
+}
+ 
+.titulo_secoes{
+    font-size: 37px;
+    color: var(--cor-preta);
+}
+.subtitulo_secoes{
+    color: var(--cor-cinza);
+}
+
+.card{
+    width: 300px;
+    height: 300px;
+    background-color: whitesmoke;
+    color: gray;
+    border-radius: 8px;
+    box-shadow:  5px 5px 10px #22222270;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card h3{
+    text-align: center;
+    color: blueviolet;
+}
+
+.card p{
+    color: gray;
+}
+
+.card_footer{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card_icones{
+    display: flex;
+    color: rgba(89, 21, 153, 0.396);
+    font-size: 1.5rem;
+    gap: 10px;
+}
+
+.icones_portfolio{
+    transition: transform 0.5s ease-in-out;
+}
+.icones_portfolio:hover{
+    transform: translateY(-5px);
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 10px;
+    height: 10px;
+    padding: 20px;
+    background-color: blueviolet;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    
+}
+
+.btn:hover{
+    background-color:  transparent;
+    border: 1px solid blueviolet;
+    color: blueviolet;
+}
+
+.btn_link_portfolio{
+    color: var(--cor-branco);
+}
+.btn_link_portfolio:hover{
+    color: var(--roxo-principal);
+}
