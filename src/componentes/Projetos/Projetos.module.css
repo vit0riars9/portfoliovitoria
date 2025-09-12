@@ -5,20 +5,5 @@
     justify-content: center;
     width: 100%;
     gap:25px ;
-    margin-block: 1rem ;
-}
-
-.content_titulos_secoes{
-    margin: 100px 0;
-    display: block;
-    text-align: center;
-
-}
- 
-.titulo_secoes{
-    font-size: 37px;
-    color: var(--cor-preta);
-}
-.subtitulo_secoes{
-    color: var(--cor-cinza);
+    margin-block:45px;
 }

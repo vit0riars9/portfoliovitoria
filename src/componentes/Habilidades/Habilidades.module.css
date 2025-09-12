@@ -1,0 +1,134 @@
+.content_habilidades {
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-family: var(--fonte-principal);
+  }
+  
+  /* Cada box (Front-End, Back-End, Designer) */
+  .box {
+    margin: 15px 0;
+    padding: 10px;
+  }
+  
+  /* Header clicável */
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .header:hover {
+    opacity: 0.8;
+  }
+  
+  /* Ícone + título */
+  .icon_title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .icon {
+    font-size: 28px;
+    color: var(--roxo-principal); 
+  }
+  
+  .icon_title h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--cor-preta);
+  }
+  
+  .icon_title p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--cor-cinza);
+  }
+  
+  .skills {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .skill {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;
+  }
+  
+  .skill_header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+  }
+  
+  .skill_header p {
+    margin: 0;
+  }
+  
+  .bar {
+    height: 6px;
+    background-color: #eee;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  
+  .bar div {
+    height: 100%;
+    background-color: var(--roxo-principal);
+  }
+
+  @media (min-width: 350px) and (max-width: 815px) {
+    .content_habilidades {
+        max-width: 95%; 
+        margin: 0 auto;
+        gap: 15px;
+        padding: 20px 10px;
+    }
+
+    .box {
+        margin: 10px 0;
+        padding: 8px;
+    }
+
+    .icon {
+        font-size: 22px; 
+    }
+
+    .icon_title h3 {
+        font-size: 18px; 
+    }
+
+    .icon_title p {
+        font-size: 13px; 
+    }
+
+    .skills {
+        margin-top: 15px;
+        gap: 10px;
+    }
+
+    .skill {
+        gap: 10px;
+    }
+
+    .skill_header p {
+        font-size: 14px;
+    }
+
+    .bar {
+        height: 5px; 
+    }
+}
+
+  
+  
+  

@@ -1,29 +1,16 @@
 .sobremim{
     justify-content: center;
 }
-.content_titulos_secoes{
-    margin-top: 100px;
-    display: block;
-    text-align: center;
-}
- 
-.titulo_secoes{
-    font-size: 37px;
-    color: var(--cor-preta);
-}
-.subtitulo_secoes{
-    color: var(--cor-cinza);
-}
 
 .content_sobremim{
-    padding: 90px 0;
+    padding: 40px 0 0 0;
     display: flex;
     justify-content: center;
 }
 
 .content_texto_sobremim{
     width: 30%;
-    padding: 120px 0px 0px;
+    padding: 120px 0 0;
     color: var(--cor-cinza);
 }
 
@@ -31,5 +18,25 @@
     width: 450px;
     height: 450px;
 }
- 
+
+@media (min-width: 350px) and (max-width: 815px) {
+    .content_sobremim {
+        flex-direction: column; 
+        align-items: center;
+        gap: 20px;
+        padding: 20px 0 0 0;
+    }
+
+    .sobremim .minhaFoto {
+        width: 220px;
+        height: 220px;
+        order: -1;
+    }
+
+    .content_texto_sobremim {
+        width: 90%; 
+        padding-top: 0;
+        text-align: center;
+    }
+}
   

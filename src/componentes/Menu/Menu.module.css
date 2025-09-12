@@ -4,7 +4,7 @@
   right: 0;
   top: 0;
   text-align: center;
-  padding: 30px;
+  padding: 40px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -44,3 +44,27 @@
   .navegacao a:hover::after {
     transform: scaleX(1);
   }
+
+  @media (min-width: 350px) and (max-width: 815px) {
+    .header {
+      display: none;
+    }
+
+    .navegacao {
+        height: auto;
+        column-gap: 1.5rem; 
+        row-gap: 0;
+        flex-direction: row; 
+        align-items: center;
+    }
+
+    .navegacao a {
+        font-size: 16px; 
+    }
+
+    .navegacao a::after {
+        bottom: -3px; 
+        height: 2px;
+    }
+}
+

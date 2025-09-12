@@ -1,6 +1,7 @@
 import Portfolio from '../Portfolio'
 import { useEffect, useState } from "react"
 import styles from './Projetos.module.css'
+import TitulosSecoes from '../TitulosSecoes'
 
 function Projetos(){
     const [repositorios, setRepositorios] = useState([])
@@ -16,10 +17,9 @@ function Projetos(){
         console.log(repositorios)
     return(
         <section className={styles.projeto}>  
-                <div className={styles.content_titulos_secoes}>
-                    <h1 className={styles.titulo_secoes}>Porfolio</h1>
-                    <p className={styles.subtitulo_secoes}>Meus projetos</p>
-                </div>
+                <>
+                <TitulosSecoes titulo="Portfólio" subtitulo="Meus projetos" />
+                </>
 
                 {
                     repositorios.length > 0 ? (

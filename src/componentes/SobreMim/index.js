@@ -1,14 +1,14 @@
 import styles from'./SobreMim.module.css'
 import minhaFoto from '../../assets/minha_foto.png';
+import TitulosSecoes from '../TitulosSecoes';
 
 function SobreMim(){
     return(
             <section className={styles.sobremim} id='sobremim'>
+                <>
+                <TitulosSecoes titulo="Sobre Mim" subtitulo="Quem eu sou?" />
+                </>
 
-                <div className={styles.content_titulos_secoes}>
-                    <h1 className={styles.titulo_secoes}>Sobre Mim</h1>
-                    <p className={styles.subtitulo_secoes}>Quem eu sou?</p>
-                </div>
                 <div className={styles.content_sobremim}>
                     <div className={styles.content_imagem_sobremim}>
                         <img 

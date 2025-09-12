@@ -7,7 +7,8 @@ function Menu(){
                 <nav className={styles.navegacao}>
                     <a href='#home'>Home</a>
                     <a href='#sobremim'>Sobre</a>
-                    <a href='#portfolio'>Portfolio</a>
+                    <a href='#habilidades'>Habilidades</a>
+                    <a href='#portfolio'>Portfólio</a>
                     <a href='#contato'>Contato</a>
                 </nav>
             </header>

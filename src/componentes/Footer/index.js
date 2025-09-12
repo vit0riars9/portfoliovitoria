@@ -4,15 +4,15 @@ import { FaLinkedin, FaInstagram, FaGithub } from "react-icons/fa";
 function Footer(){
     return(
         <footer className={styles.footer} id='footer'>
-            <p>Desenvolvedora FullStack apaixonada por criar experiências digitais incríveis.</p>
+            {/* <p>Desenvolvedora FullStack apaixonada por criar experiências digitais incríveis.</p> */}
                     <div className={styles.icones_redes_socais_footer}> 
                         <a href="#">
                             <FaLinkedin />
                         </a>
-                        <a href="#">
+                        <a href="https://www.instagram.com/vs0uza/">
                             <FaInstagram />
                         </a>
-                        <a href="#">
+                        <a href="https://github.com/vit0riars9">
                             <FaGithub />
                         </a>
                     </div>

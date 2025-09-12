@@ -1,14 +1,14 @@
 import styles from './Contato.module.css'
 import { FaPhoneAlt } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
+import TitulosSecoes from '../TitulosSecoes';
 
 function Contato(){
     return(
         <section className={styles.contato} id='contato'>
-                <div className={styles.content_titulos_secoes}>
-                    <h1 className={styles.titulo_secoes}>Contato</h1>
-                    <p className={styles.subtitulo_secoes}>Fale comigo!</p>
-                </div>
+                <>
+                <TitulosSecoes titulo="Contato" subtitulo="Fale comigo!" />
+                </>
                 <div className={styles.content_contato}>
                     <div className={styles.dados_contato}>
                         <p>

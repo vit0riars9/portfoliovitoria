@@ -1,5 +1,5 @@
 .home{
-    margin-top: 30px;
+    margin: 100px 0 0 0;
     display: flex;
     justify-content: center;
     font-family: var(--fonte-principal);
@@ -32,7 +32,7 @@
 .redes_sociais_home {
     display: flex;
     gap: 1rem;
-    margin-top: 40px;
+    margin: 40px 0 0 0;
   }
   
   .redes_sociais_home a {
@@ -46,3 +46,48 @@
     color: var(--roxo-medio);
     transform: translateY(-5px) scale(1.03);
   }
+
+  @media (min-width: 350px) and (max-width: 815px) {
+    .home {
+      display: flex;
+      flex-direction: column-reverse; 
+      align-items: center;
+      gap: 1px;
+      margin: 50px 0 0 0;
+  }
+
+    .minhaFoto {
+        order: -1; 
+        width: 230px;
+        height: 230px;
+    }
+
+    .content_texto_home {
+        margin: 0 auto;
+        padding: 20px 0 0 0;
+        text-align: center;
+    }
+
+    .titulo_home {
+        font-size: 1.8rem;
+        font-weight: 600;
+    }
+
+    .subtitulo_home {
+        font-size: 1.2rem;
+        font-weight: 500;
+    }
+
+    .descricao_home {
+        font-size: 0.9rem;
+        line-height: 1.4;
+        margin: 10px 0 0 0;
+    }
+
+    .redes_sociais_home {
+        justify-content: center;
+        margin: 20px 0 0 0;
+    }
+}
+
+  

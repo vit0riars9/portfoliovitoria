@@ -18,10 +18,10 @@ function Home(){
                     <a href="#">
                             <FaLinkedin />
                     </a>
-                    <a href="#">
+                    <a href="#https://www.instagram.com/vs0uza/">
                         <FaInstagram />
                     </a>
-                    <a href="#">
+                    <a href="https://github.com/vit0riars9">
                         <FaGithub />
                     </a>
                 </div>
